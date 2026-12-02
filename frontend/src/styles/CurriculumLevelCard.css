@@ -1,0 +1,360 @@
+/* Curriculum level cards */
+
+.curriculum-level-card {
+  background: #fff;
+  border: 1px solid #e4e4e7;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.curriculum-level-card.available,
+.curriculum-level-card.in_progress {
+  border-color: #93b4f8;
+}
+
+.curriculum-level-card.completed {
+  background: #fafcfa;
+}
+
+/* Level header */
+
+.curriculum-level-card .curriculum-level-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  width: 100%;
+  padding: 24px;
+  border: none;
+  border-radius: 0;
+  text-align: left;
+  background: transparent;
+}
+
+.curriculum-level-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.curriculum-level-heading {
+  flex: 1;
+  min-width: 0;
+}
+
+.curriculum-level-heading > span {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: #71717a;
+}
+
+.curriculum-level-heading h3 {
+  margin: 5px 0 0;
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -0.4px;
+}
+
+.curriculum-level-status {
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: #f4f4f5;
+  color: #71717a;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.curriculum-level-status.available,
+.curriculum-level-status.in_progress {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.curriculum-level-status.completed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.curriculum-expand {
+  font-size: 22px;
+  color: #71717a;
+}
+
+/* Level progress */
+
+.curriculum-level-progress {
+  padding: 0 24px 24px;
+}
+
+.curriculum-progress-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 12px;
+  color: #71717a;
+}
+
+.curriculum-progress-label strong {
+  color: #18181b;
+  font-size: 14px;
+}
+
+.curriculum-progress-track {
+  height: 6px;
+  background: #e4e4e7;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.curriculum-progress-fill {
+  height: 100%;
+  background: #2563eb;
+  border-radius: 10px;
+  transition: width 400ms ease;
+}
+
+.curriculum-level-card.completed .curriculum-progress-fill {
+  background: #16a34a;
+}
+
+/* Expanded level content */
+
+.curriculum-level-body {
+  padding: 24px;
+  border-top: 1px solid #e4e4e7;
+}
+
+.curriculum-level-description {
+  margin: 0 0 28px;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #71717a;
+}
+
+/* Learning topics */
+
+.curriculum-topics {
+  margin-bottom: 28px;
+}
+
+.curriculum-topics h4 {
+  margin: 0 0 16px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.curriculum-topic-table-wrapper {
+  overflow-x: auto;
+  border: 1px solid #e4e4e7;
+  border-radius: 10px;
+}
+
+.curriculum-topic-table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+}
+
+.curriculum-topic-table th {
+  padding: 14px 12px;
+  background: #f7f8fa;
+  font-size: 11px;
+  font-weight: 500;
+  color: #71717a;
+  text-align: center;
+}
+
+.curriculum-topic-table td {
+  padding: 16px 12px;
+  border-top: 1px solid #e4e4e7;
+  text-align: center;
+  font-size: 13px;
+}
+
+.curriculum-topic-table th:first-child,
+.curriculum-topic-table td:first-child {
+  text-align: left;
+  padding-left: 18px;
+  width: 40%;
+}
+
+.curriculum-topic-table td strong {
+  display: block;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.curriculum-topic-category {
+  display: block;
+  margin-top: 5px;
+  font-size: 11px;
+  color: #71717a;
+}
+
+/* Assessment indicators */
+
+.topic-indicator {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.topic-indicator.complete {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.topic-indicator.pending {
+  background: #f4f4f5;
+  color: #a1a1aa;
+}
+
+/* Practical project */
+
+.curriculum-project {
+  padding: 24px;
+  border: 1px solid #e4e4e7;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.curriculum-project h3 {
+  margin: 0 0 12px;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.4px;
+}
+
+.curriculum-project > p {
+  margin: 0 0 24px;
+  color: #71717a;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.curriculum-project-links {
+  display: flex;
+  flex-direction: column;
+}
+
+.curriculum-project-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 0;
+  border-top: 1px solid #e4e4e7;
+  font-size: 13px;
+}
+
+.curriculum-project-link small {
+  color: #71717a;
+  text-align: right;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+
+.curriculum-project-link a {
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.curriculum-project-link a:hover {
+  text-decoration: underline;
+}
+
+.curriculum-project-specification {
+  max-height: 400px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 20px;
+  background: white;
+  border: 1px solid #e4e4e7;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Level actions */
+
+.curriculum-level-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.curriculum-level-actions p {
+  flex: 1;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #71717a;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+  .curriculum-level-card .curriculum-level-header {
+    padding: 16px;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .curriculum-level-number {
+    width: 42px;
+    height: 42px;
+    font-size: 19px;
+  }
+
+  .curriculum-level-heading h3 {
+    font-size: 16px;
+  }
+
+  .curriculum-level-progress {
+    padding: 0 16px 20px;
+  }
+
+  .curriculum-level-body {
+    padding: 16px;
+  }
+
+  .curriculum-project {
+    padding: 18px;
+  }
+
+  .curriculum-project-link {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .curriculum-level-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .curriculum-progress-fill {
+    transition: none;
+  }
+}

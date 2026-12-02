@@ -8,3 +8,16 @@ node_modules/
 dist/
 *.tsbuildinfo
 .DS_Store
+# Local uploaded files
+backend/storage/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local development
+.vscode/
+
+# Private project planning
+backend/data/ai_workshop_plan.md
